@@ -75,4 +75,4 @@ This system includes basic authentication suitable for demo purposes. For produc
 
 ## 📄 License
 
-Open source - feel free to modify and use for your projects.
+Open source - feel free to modify and use for your projects."# POS_MIniMart168" 
