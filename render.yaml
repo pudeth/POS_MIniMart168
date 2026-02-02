@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: pos-system
+    env: docker
+    plan: free # Change to a paid plan if you need more resources
+    region: ohio
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: APP_KEY
+        generateValue: true
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: false
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: DB_CONNECTION
+        value: sqlite
+      - key: DB_DATABASE
+        value: /var/www/html/database/database.sqlite
+    disk:
+      name: pos-data
+      mountPath: /var/www/html/database
+      sizeGB: 1

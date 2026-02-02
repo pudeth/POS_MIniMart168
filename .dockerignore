@@ -1,0 +1,16 @@
+node_modules/
+vendor/
+.env
+.git/
+storage/*.key
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+bootstrap/cache/*
+public/build/
+public/storage
+tests/
+phpunit.xml
+.zencoder/
+.zenflow/
